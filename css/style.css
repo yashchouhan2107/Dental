@@ -40,8 +40,10 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: initial; /* Handled by Lenis */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
 }
 
 body {
@@ -49,7 +51,6 @@ body {
     color: var(--color-text-main);
     background-color: var(--color-bg);
     line-height: 1.6;
-    overflow-x: hidden;
     cursor: none; /* Custom cursor */
 }
 
@@ -146,6 +147,12 @@ a { text-decoration: none; color: inherit; }
 .btn-secondary:hover {
     background-color: #000;
     transform: translateY(-2px);
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
 }
 .btn-outline {
     background-color: transparent;
@@ -285,7 +292,9 @@ a { text-decoration: none; color: inherit; }
 /* Mobile Nav Styles */
 @media (max-width: 768px) {
     .nav-container {
-        width: 92%; /* Slightly more breathing room on mobile */
+        width: 100% !important;
+        padding: 0 1.5rem !important; /* Force padding to keep elements away from edges */
+        box-sizing: border-box !important;
     }
     .nav-links {
         position: fixed;
@@ -295,7 +304,7 @@ a { text-decoration: none; color: inherit; }
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        gap: 3rem;
+        gap: 2.5rem;
         transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
         box-shadow: -10px 0 30px rgba(0,0,0,0.05);
         z-index: 1000;
@@ -307,8 +316,8 @@ a { text-decoration: none; color: inherit; }
         font-size: 1.5rem;
     }
     .mobile-menu-btn {
-        display: block;
-        margin-right: -0.5rem; /* Offset for internal icon padding */
+        display: block !important;
+        margin-right: 0 !important; /* Keep icon safely inside container padding */
     }
     .nav-btn {
         display: none;
@@ -713,8 +722,11 @@ a { text-decoration: none; color: inherit; }
         --spacing-xl: 5rem;
     }
     .hero {
-        overflow: visible; /* Allow content to flow if needed */
+        overflow-x: hidden !important; /* Prevent horizontal scroll */
+        overflow-y: visible;
         padding-top: 80px; /* Reduced padding from 100px */
+        width: 100%;
+        position: relative;
     }
     .hero-container {
         grid-template-columns: 1fr;
@@ -816,13 +828,23 @@ a { text-decoration: none; color: inherit; }
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 768px) { 
     h1 { font-size: 2.5rem; }
     .hero-actions {
-        flex-direction: column;
-        width: 100%;
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 1.25rem !important;
+        align-items: stretch !important;
     }
-    .btn {
-        width: 100%;
+    .hero-actions .btn {
+        width: 100% !important;
+        margin-bottom: 0 !important;
+    }
+    /* Explicitly add margin as fallback for older browsers or flex bugs */
+    .hero-actions .btn:not(:last-child) {
+        margin-bottom: 1.25rem !important;
     }
 }
+
+
