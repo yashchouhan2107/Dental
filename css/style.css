@@ -249,6 +249,31 @@ a { text-decoration: none; color: inherit; }
     align-items: center;
     gap: 1.5rem;
 }
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem; /* Increased spacing between items */
+}
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+    padding: 0.5rem 0;
+}
+.nav-link:after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 2px;
+    background: var(--color-primary);
+    transition: width 0.3s ease;
+}
+.nav-link:hover:after {
+    width: 100%;
+}
+.nav-link:hover {
+    color: var(--color-primary);
+}
 .mobile-menu-btn { 
     display: none; 
     font-size: 2rem; 
@@ -259,6 +284,9 @@ a { text-decoration: none; color: inherit; }
 
 /* Mobile Nav Styles */
 @media (max-width: 768px) {
+    .nav-container {
+        width: 92%; /* Slightly more breathing room on mobile */
+    }
     .nav-links {
         position: fixed;
         top: 0; right: -100%;
@@ -280,6 +308,7 @@ a { text-decoration: none; color: inherit; }
     }
     .mobile-menu-btn {
         display: block;
+        margin-right: -0.5rem; /* Offset for internal icon padding */
     }
     .nav-btn {
         display: none;
@@ -683,11 +712,19 @@ a { text-decoration: none; color: inherit; }
     :root {
         --spacing-xl: 5rem;
     }
+    .hero {
+        overflow: visible; /* Allow content to flow if needed */
+        padding-top: 80px; /* Reduced padding from 100px */
+    }
     .hero-container {
         grid-template-columns: 1fr;
         text-align: center;
-        padding-top: 6rem; /* More space for nav */
+        padding-top: 2rem; /* Reduced padding from 6rem */
         min-height: auto;
+    }
+    .hero-title {
+        font-size: clamp(2.25rem, 8vw, 3rem); /* Smaller font on mobile */
+        margin-top: 1rem;
     }
     .hero-content {
         max-width: 100%;
@@ -697,16 +734,18 @@ a { text-decoration: none; color: inherit; }
     }
     .hero-actions {
         justify-content: center;
+        gap: 1rem;
     }
     .hero-stats {
         justify-content: center;
+        gap: 1.5rem;
     }
     .canvas-container {
         position: absolute;
         width: 100%;
         height: 100%;
         top: 0; left: 0;
-        opacity: 0.3; /* Subtle background cross on mobile */
+        opacity: 0.2; /* Subtle cross on mobile background */
         pointer-events: none;
     }
     .hero-container {
