@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Dental | Crafting Perfect Smiles</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bx-plus-medical'></i> Aura Dental
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary nav-btn">Book Appointment</a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class='bx bx-menu'></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Smooth Scroll Wrapper -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Hero Section with 3D Canvas -->
+            <section id="home" class="hero section-spacing">
+                <!-- 3D Background Canvas Container -->
+                <div id="canvas-container" class="canvas-container"></div>
+                
+                <div class="bg-shape shape-1"></div>
+
+                <div class="container hero-container relative-z">
+                    <div class="hero-content">
+                        <span class="badge" data-gsap="fade-up">Premium Dental Care</span>
+                        <h1 class="hero-title" data-gsap="fade-up" data-delay="0.2">
+                            Redefining the <br> <span class="text-accent italic">Art of Dentistry.</span>
+                        </h1>
+                        <p class="hero-description" data-gsap="fade-up" data-delay="0.4">
+                            Experience world-class dental care in a state-of-the-art clinic designed for your comfort. Your exquisite smile begins here.
+                        </p>
+                        <div class="hero-actions" data-gsap="fade-up" data-delay="0.6">
+                            <a href="#contact" class="btn btn-primary">Book Consultation <i class='bx bx-right-arrow-alt'></i></a>
+                            <a href="#services" class="btn btn-outline">Explore Services</a>
+                        </div>
+                        <div class="hero-stats" data-gsap="fade-up" data-delay="0.8">
+                            <div class="stat-item">
+                                <h3>15+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>10k+</h3>
+                                <p>Happy Patients</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>4.9/5</h3>
+                                <p>Average Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="about section-spacing bg-light">
+                <div class="container about-container">
+            <div class="about-image">
+                        <div class="img-wrapper" data-tilt data-tilt-max="5" data-tilt-scale="1.05">
+                            <img src="lead_dentist.png" alt="Dr. Aryan Sharma">
+                            <div class="experience-badge">
+                                <span class="years">15</span>
+                                <span class="text">Years of<br>Excellence</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <div class="section-header">
+                            <span class="subtitle">About Our Lead Dentist</span>
+                            <h2 class="title">Meet Dr. Aryan Sharma</h2>
+                        </div>
+                        <p class="description">
+                            Dr. Sharma believes that a beautiful smile can transform a person's life. With over a decade of specialized training in cosmetic dentistry and implantology, he brings an artist's touch and flawless precision to every procedure.
+                        </p>
+                        <p class="description">
+                            Our clinic is equipped with the latest 3D scanning technology and pain-free solutions, ensuring your visit is both productive and profoundly comfortable.
+                        </p>
+                        <ul class="features-list">
+                            <li><i class='bx bxs-check-circle'></i> Award-winning Orthodontist</li>
+                            <li><i class='bx bxs-check-circle'></i> Advanced 3D Imaging Technology</li>
+                            <li><i class='bx bxs-check-circle'></i> Pain-free Laser Treatments</li>
+                            <li><i class='bx bxs-check-circle'></i> Lifetime Smile Guarantee</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary mt-4">Read Full Bio</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="services section-spacing">
+                <div class="container">
+                    <div class="section-header center">
+                        <span class="subtitle">Our Expertise</span>
+                        <h2 class="title">Comprehensive <span class="italic text-accent">Dental Services</span></h2>
+                        <p class="desc-center">We offer a wide spectrum of premium dental treatments using cutting-edge technology to give you the perfect smile.</p>
+                    </div>
+
+                    <div class="services-grid">
+                        <div class="service-card glass-panel" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                            <div class="card-inner">
+                                <img src="cosmetic_smile.png" alt="Cosmetic Dentistry" class="service-img">
+                                <div class="service-icon"><i class='bx bx-smile'></i></div>
+                                <h3>Cosmetic Dentistry</h3>
+                                <p>Enhance the aesthetics of your smile with premium veneers, precise edge bonding, and complete digital smile design.</p>
+                                <a href="#" class="learn-more">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                            </div>
+                            <div class="card-glow"></div>
+                        </div>
+
+                        <div class="service-card glass-panel" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                            <div class="card-inner">
+                                <img src="dental_implants.png" alt="Dental Implants" class="service-img">
+                                <div class="service-icon"><i class='bx bx-certification'></i></div>
+                                <h3>Dental Implants</h3>
+                                <p>Permanent, natural-looking tooth replacements that restore both functional integrity and uncompromised beauty.</p>
+                                <a href="#" class="learn-more">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                            </div>
+                            <div class="card-glow"></div>
+                        </div>
+
+                        <div class="service-card glass-panel" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                            <div class="card-inner">
+                                <img src="laser_whitening.png" alt="Laser Whitening" class="service-img">
+                                <div class="service-icon"><i class='bx bxs-magic-wand'></i></div>
+                                <h3>Laser Whitening</h3>
+                                <p>State-of-the-art laser teeth whitening for a dazzlingly bright smile in just one comfortable single session.</p>
+                                <a href="#" class="learn-more">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                            </div>
+                            <div class="card-glow"></div>
+                        </div>
+
+                        <div class="service-card glass-panel" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                            <div class="card-inner">
+                                <img src="orthodontics.png" alt="Orthodontics" class="service-img">
+                                <div class="service-icon"><i class='bx bx-shield-plus'></i></div>
+                                <h3>Orthodontics</h3>
+                                <p>Clear aligners and modern aesthetic braces to correct misalignments seamlessly, quickly, and invisibly.</p>
+                                <a href="#" class="learn-more">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                            </div>
+                            <div class="card-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Clinic Gallery Section -->
+            <section id="gallery" class="gallery section-spacing">
+                <div class="container">
+                    <div class="section-header center">
+                        <span class="subtitle">Our Clinic</span>
+                        <h2 class="title">State-of-the-Art <span class="italic text-accent">Facilities</span></h2>
+                        <p class="desc-center">Take a tour of our luxurious and relaxing dental environment designed entirely around your comfort.</p>
+                    </div>
+                    
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <img src="cosmetic_smile.png" alt="Clinic Operation Room">
+                        </div>
+                        <div class="gallery-item" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <img src="dental_equipment.png" alt="Advanced Dental Tools">
+                        </div>
+                        <div class="gallery-item wide" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                             <img src="clinic_reception.png" alt="Luxury Reception">
+                        </div>
+                        <div class="gallery-item" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <img src="laser_whitening.png" alt="Dental Procedure">
+                        </div>
+                        <div class="gallery-item" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <img src="consultation_room.png" alt="Consultation Room">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section id="testimonials" class="testimonials section-spacing bg-light">
+                <div class="bg-shape shape-3"></div>
+                <div class="container">
+                    <div class="section-header center">
+                        <span class="subtitle">Testimonials</span>
+                        <h2 class="title">Stories of <span class="italic text-accent">Transformation</span></h2>
+                    </div>
+
+                    <div class="testimonial-slider">
+                        <div class="testimonial-card glass-panel" data-tilt data-tilt-max="5" data-tilt-axis="y">
+                            <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                            <p class="review-text">"The level of care at Aura Dental is unprecedented. Dr. Sharma transformed my smile with veneers, and the entire process was utterly painless and luxurious. Highly recommended!"</p>
+                            <div class="client-info">
+                                <img src="testimonial_1.png" class="client-img" alt="Ananya I.">
+                                <div class="client-details">
+                                    <h4>Ananya Iyer</h4>
+                                    <div class="stars">
+                                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card glass-panel" data-tilt data-tilt-max="5" data-tilt-axis="y">
+                            <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                            <p class="review-text">"I always dreaded the dentist until I found Aura. The calm atmosphere, the tech, and the gentle approach changed my perspective entirely. Best clinic in Mumbai."</p>
+                            <div class="client-info">
+                                <img src="testimonial_2.png" class="client-img" alt="Rahul K.">
+                                <div class="client-details">
+                                    <h4>Rahul Kapoor</h4>
+                                    <div class="stars">
+                                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact / Footer -->
+            <footer id="contact" class="footer">
+                <div class="container footer-container">
+                    <div class="footer-brand">
+                        <a href="#" class="logo footer-logo">
+                            <i class='bx bx-plus-medical'></i> Aura Dental
+                        </a>
+                        <p class="footer-desc">Redefining modern dentistry with a blend of art, science, and exceptional patient care.</p>
+                        <div class="social-links">
+                            <a href="#"><i class='bx bxl-instagram'></i></a>
+                            <a href="#"><i class='bx bxl-facebook'></i></a>
+                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-info">
+                            <li><i class='bx bx-map'></i> 101, Ocean View Towers, Malabar Hill, Mumbai, India - 400006</li>
+                            <li><i class='bx bx-phone'></i> +91 22 2345 6789</li>
+                            <li><i class='bx bx-envelope'></i> reach@auradental.in</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-form border-glow">
+                        <h4>Book an Appointment</h4>
+                        <form action="#" class="appointment-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                            <button type="submit" class="btn btn-primary w-100">Request Visit</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Aura Dental. All rights reserved.</p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Lenovo Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Three.js for 3D Rendering -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="./js/three-scene.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
